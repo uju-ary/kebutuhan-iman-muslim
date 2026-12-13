@@ -77,60 +77,63 @@ fun HomeScreen() {
             )
         }
     ) { padding ->
-        if (activeMenu == null) {
-            LazyVerticalGrid(
-                columns = GridCells.Fixed(2),
-                contentPadding = PaddingValues(16.dp),
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
-                modifier = Modifier.padding(padding)
-            ) {
-                items(menus) { item ->
-                    val cardColor = if (item.isDonation) {
-                        MaterialTheme.colorScheme.tertiaryContainer
-                    } else {
-                        MaterialTheme.colorScheme.surfaceVariant
-                    }
-                    val iconTint = if (item.isDonation) {
-                        Color(0xFFFF6B6B)
-                    } else {
-                        MaterialTheme.colorScheme.primary
-                    }
+        when (activeMenu) {
+            null -> {
+                LazyVerticalGrid(
+                    columns = GridCells.Fixed(2),
+                    contentPadding = PaddingValues(16.dp),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    modifier = Modifier.padding(padding)
+                ) {
+                    items(menus) { item ->
+                        val cardColor = if (item.isDonation) {
+                            MaterialTheme.colorScheme.tertiaryContainer
+                        } else {
+                            MaterialTheme.colorScheme.surfaceVariant
+                        }
+                        val iconTint = if (item.isDonation) Color(0xFFFF6B6B) else MaterialTheme.colorScheme.primary
 
-                    Card(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(125.dp)
-                            .clickable {
-                                if (item.isDonation) {
-                                    try {
-                                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(saweriaUrl))
-                                        context.startActivity(intent)
-                                    } catch (e: Exception) {
-                                        Toast.makeText(context, "Tidak dapat membuka browser", Toast.LENGTH_SHORT).show()
+                        Card(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(125.dp)
+                                .clickable {
+                                    if (item.isDonation) {
+                                        try {
+                                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(saweriaUrl)))
+                                        } catch (e: Exception) {
+                                            Toast.makeText(context, "Tidak dapat membuka browser", Toast.LENGTH_SHORT).show()
+                                        }
+                                    } else {
+                                        activeMenu = item.title
                                     }
-                                } else {
-                                    activeMenu = item.title
-                                }
-                            },
-                        colors = CardDefaults.cardColors(containerColor = cardColor)
-                    ) {
-                        Column(
-                            modifier = Modifier.fillMaxSize().padding(14.dp),
-                            verticalArrangement = Arrangement.SpaceBetween
+                                },
+                            colors = CardDefaults.cardColors(containerColor = cardColor)
                         ) {
-                            Icon(item.icon, contentDescription = null, tint = iconTint, modifier = Modifier.size(30.dp))
-                            Column {
-                                Text(item.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
-                                Text(item.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Column(
+                                modifier = Modifier.fillMaxSize().padding(14.dp),
+                                verticalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Icon(item.icon, contentDescription = null, tint = iconTint, modifier = Modifier.size(30.dp))
+                                Column {
+                                    Text(item.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+                                    Text(item.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
                             }
                         }
                     }
                 }
             }
-        } else {
-            Box(modifier = Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.Center) {
-                Text("Modul $activeMenu siap diisi pada tahap berikutnya.")
+            "Pengaturan Suara" -> {
+                Box(modifier = Modifier.fillMaxSize().padding(padding)) {
+                    AudioSettingsScreen()
+                }
+            }
+            else -> {
+                Box(modifier = Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.Center) {
+                    Text("Modul $activeMenu siap diisi.")
+                }
             }
         }
     }
