@@ -130,6 +130,7 @@ fun HomeScreen() {
                 "Jadwal Adzan" -> AdzanScheduleScreen()
                 "Waktu Imsak" -> ImsakScreen()
                 "Sepertiga Malam" -> TahajudScreen()
+                "48 Doa Harian" -> DailyPrayersScreen()
                 "Kalender Hijriyah" -> HijriCalendarScreen()
                 "Kalkulator Zakat" -> ZakatCalculatorScreen()
                 "Kalkulator Warisan" -> FaraidCalculatorScreen()
