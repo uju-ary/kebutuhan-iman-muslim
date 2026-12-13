@@ -130,10 +130,13 @@ fun HomeScreen() {
                 "Jadwal Adzan" -> AdzanScheduleScreen()
                 "Waktu Imsak" -> ImsakScreen()
                 "Sepertiga Malam" -> TahajudScreen()
+                "Kalender Hijriyah" -> HijriCalendarScreen()
+                "Kalkulator Zakat" -> ZakatCalculatorScreen()
+                "Kalkulator Warisan" -> FaraidCalculatorScreen()
                 "Pengaturan Suara" -> AudioSettingsScreen()
                 else -> {
                     Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                        Text("Modul $activeMenu siap diisi pada Tahap 3 & 4.")
+                        Text("Modul $activeMenu siap diisi pada Tahap 3B.")
                     }
                 }
             }
