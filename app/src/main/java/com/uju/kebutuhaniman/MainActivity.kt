@@ -5,6 +5,7 @@ import android.net.Uri
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -15,7 +16,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -50,6 +50,10 @@ fun HomeScreen() {
     val context = LocalContext.current
     var activeMenu by remember { mutableStateOf<String?>(null) }
     val saweriaUrl = "https://saweria.co/ujuary"
+
+    BackHandler(enabled = activeMenu != null) {
+        activeMenu = null
+    }
 
     val menus = listOf(
         MenuItem("Arah Kiblat", "Kompas GPS Akurat", Icons.Default.Explore),
@@ -135,11 +139,6 @@ fun HomeScreen() {
                 "Kalkulator Zakat" -> ZakatCalculatorScreen()
                 "Kalkulator Warisan" -> FaraidCalculatorScreen()
                 "Pengaturan Suara" -> AudioSettingsScreen()
-                else -> {
-                    Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                        Text("Modul $activeMenu siap diisi pada Tahap 3B.")
-                    }
-                }
             }
         }
     }
