@@ -154,10 +154,20 @@ fun FaraidCalculatorScreen() {
                     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                         Row(
                             modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.Top
                         ) {
-                            Text("${item.heirName} (${item.portionLabel})", fontWeight = FontWeight.SemiBold)
-                            Text(rupiah.format(item.amount), fontWeight = FontWeight.Bold)
+                            Text(
+                                text = "${item.heirName} (${item.portionLabel})",
+                                fontWeight = FontWeight.SemiBold,
+                                modifier = Modifier.weight(1f).padding(end = 12.dp)
+                            )
+                            Text(
+                                text = rupiah.format(item.amount),
+                                fontWeight = FontWeight.Bold,
+                                maxLines = 1,
+                                softWrap = false
+                            )
                         }
                         Text(item.note, style = MaterialTheme.typography.bodySmall)
                     }

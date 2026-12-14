@@ -23,6 +23,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
@@ -209,6 +210,28 @@ fun QiblaScreen() {
                     val radius = size.minDimension / 2.2f
 
                     drawCircle(color = Color.Gray.copy(alpha = 0.25f), radius = radius, center = center)
+
+                    // Huruf arah mata angin (U, T, S, B) berputar sesuai orientasi kompas
+                    val directions = listOf(
+                        Triple("U", 0f, android.graphics.Color.parseColor("#FF6B6B")),
+                        Triple("T", 90f, android.graphics.Color.WHITE),
+                        Triple("S", 180f, android.graphics.Color.WHITE),
+                        Triple("B", 270f, android.graphics.Color.WHITE)
+                    )
+                    val labelRadius = radius - 34f
+                    val textPaint = android.graphics.Paint().apply {
+                        textSize = 38f
+                        textAlign = android.graphics.Paint.Align.CENTER
+                        isFakeBoldText = true
+                        isAntiAlias = true
+                    }
+                    directions.forEach { (label, deg, textColor) ->
+                        val angleRad = Math.toRadians((deg - azimuth - 90f).toDouble())
+                        val tx = center.x + (labelRadius * kotlin.math.cos(angleRad)).toFloat()
+                        val ty = center.y + (labelRadius * kotlin.math.sin(angleRad)).toFloat() + 13f
+                        textPaint.color = textColor
+                        drawContext.canvas.nativeCanvas.drawText(label, tx, ty, textPaint)
+                    }
 
                     // Garis patokan atas HP
                     drawLine(

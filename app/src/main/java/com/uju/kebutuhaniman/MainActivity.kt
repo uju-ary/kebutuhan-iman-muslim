@@ -51,6 +51,8 @@ fun HomeScreen() {
     var activeMenu by remember { mutableStateOf<String?>(null) }
     val saweriaUrl = "https://saweria.co/ujuary"
 
+    var showDonationDialog by remember { mutableStateOf(false) }
+
     BackHandler(enabled = activeMenu != null) {
         activeMenu = null
     }
@@ -60,7 +62,7 @@ fun HomeScreen() {
         MenuItem("Jadwal Adzan", "Suara Adzan & Subuh", Icons.Default.NotificationsActive),
         MenuItem("Waktu Imsak", "Notifikasi Otomatis", Icons.Default.Bedtime),
         MenuItem("Sepertiga Malam", "Alarm Tahajud On/Off", Icons.Default.Alarm),
-        MenuItem("48 Doa Harian", "Doa & Pilihan Al-Qur'an", Icons.Default.MenuBook),
+        MenuItem("83 Doa Harian", "Doa & Pilihan Al-Qur'an", Icons.Default.MenuBook),
         MenuItem("Kalender Hijriyah", "Tanggal & Puasa Sunnah", Icons.Default.CalendarMonth),
         MenuItem("Kalkulator Zakat", "Cek Nisab & Maal", Icons.Default.Calculate),
         MenuItem("Kalkulator Warisan", "Faraid Lengkap", Icons.Default.AccountBalance),
@@ -105,11 +107,7 @@ fun HomeScreen() {
                                     .height(125.dp)
                                     .clickable {
                                         if (item.isDonation) {
-                                            try {
-                                                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(saweriaUrl)))
-                                            } catch (e: Exception) {
-                                                Toast.makeText(context, "Tidak dapat membuka browser", Toast.LENGTH_SHORT).show()
-                                            }
+                                            showDonationDialog = true
                                         } else {
                                             activeMenu = item.title
                                         }
@@ -141,5 +139,52 @@ fun HomeScreen() {
                 "Pengaturan Suara" -> AudioSettingsScreen()
             }
         }
+    }
+
+    if (showDonationDialog) {
+        AlertDialog(
+            onDismissRequest = { showDonationDialog = false },
+            icon = {
+                Icon(
+                    imageVector = Icons.Default.Favorite,
+                    contentDescription = null,
+                    tint = Color(0xFFFF6B6B)
+                )
+            },
+            title = {
+                Text(
+                    text = "Dukung Pengembangan & Rilis Resmi",
+                    fontWeight = FontWeight.Bold
+                )
+            },
+            text = {
+                Text(
+                    text = "Donasi Anda sangat membantu biaya pengembangan aplikasi Kebutuhan Iman Muslim serta pendaftaran akun pengembang resmi agar aplikasi ini dapat hadir di toko aplikasi:\n\n" +
+                        "• Google Play Store: US$25 sekali bayar (± Rp460.500)\n" +
+                        "• Apple App Store: US$99 per tahun (± Rp1.823.580/tahun)\n" +
+                        "• Total kebutuhan kedua toko: ± Rp2.284.080 (estimasi kurs Rp18.420/USD, belum termasuk pajak PPN digital).\n\n" +
+                        "Jazakumullahu khairan katsiran atas setiap dukungan dan doa Anda."
+                )
+            },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        showDonationDialog = false
+                        try {
+                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(saweriaUrl)))
+                        } catch (e: Exception) {
+                            Toast.makeText(context, "Tidak dapat membuka browser", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                ) {
+                    Text("Lanjut ke Saweria")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showDonationDialog = false }) {
+                    Text("Tutup")
+                }
+            }
+        )
     }
 }
