@@ -138,4 +138,144 @@ val prayersPart3 = listOf(
         hadithGrade = "Al-Qur'an",
         whenToRead = "Dibaca kapan saja setelah salat maupun di waktu-waktu mustajab."
     )
+    ,
+    DailyPrayerItem(
+        uniqueId = "doa_zikir_ridha_pagi_petang",
+        categoryId = "cat_zikir",
+        title = "Zikir Ridha kepada Allah, Islam, dan Nabi ﷺ (3x)",
+        arabic = "رَضِيْتُ بِاللّٰهِ رَبًّا، وَبِالْإِسْلَامِ دِيْنًا، وَبِمُحَمَّدٍ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
+        latin = "Radhiitu billaahi rabbaa, wa bil islaami diinaa, wa bimuhammadin shallallaahu 'alaihi wa sallama nabiyyaa.",
+        translation = "Aku ridha Allah sebagai Tuhanku, Islam sebagai agamaku, dan Muhammad ﷺ sebagai nabiku.",
+        source = "HR. Abu Dawud dan Tirmidzi",
+        referenceNumber = "Abu Dawud No. 5072, Tirmidzi No. 3389",
+        hadithGrade = "Hasan",
+        whenToRead = "Dibaca 3 kali pada waktu pagi dan 3 kali pada waktu petang.",
+        repeatCount = 3,
+        repeatNote = "Dibaca 3 kali pagi dan 3 kali petang."
+    ),
+    DailyPrayerItem(
+        uniqueId = "doa_zikir_ilmu_rezeki_pagi",
+        categoryId = "cat_zikir",
+        title = "Doa Pagi Memohon Ilmu, Rezeki, dan Amal",
+        arabic = "اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+        latin = "Allaahumma innii as-aluka 'ilman naafi'aa, wa rizqan thayyibaa, wa 'amalan mutaqabbalaa.",
+        translation = "Ya Allah, sesungguhnya aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang baik (halal), dan amal yang diterima.",
+        source = "HR. Ibnu Majah",
+        referenceNumber = "No. 925",
+        hadithGrade = "Sahih",
+        whenToRead = "Dibaca pada waktu pagi setelah salam Salat Subuh."
+    )
+    ,
+    DailyPrayerItem(
+        uniqueId = "doa_keluarga_pasangan_keturunan",
+        categoryId = "cat_keluarga",
+        title = "Doa Memohon Pasangan dan Keturunan Saleh",
+        arabic = "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِيْنَ إِمَامًا",
+        latin = "Rabbanaa hab lanaa min azwaajinaa wa dzurriyyaatinaa qurrata a'yun, waj'alnaa lilmuttaqiina imaamaa.",
+        translation = "Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyenang hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+        source = "QS. Al-Furqan: 74",
+        referenceNumber = "Surah ke-25, Ayat 74",
+        hadithGrade = "Al-Qur'an",
+        whenToRead = "Dibaca kapan saja, terutama setelah salat fardu dan di sepertiga malam."
+    ),
+    DailyPrayerItem(
+        uniqueId = "doa_keluarga_perlindungan_anak",
+        categoryId = "cat_keluarga",
+        title = "Doa Perlindungan untuk Anak dari Gangguan",
+        arabic = "أُعِيْذُكُمَا بِكَلِمَاتِ اللّٰهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+        latin = "U'iidzukumaa bikalimaatillaahit taammati min kulli syaithaanin wa haammah, wa min kulli 'ainin laammah.",
+        translation = "Aku memohonkan perlindungan untuk kalian berdua dengan kalimat-kalimat Allah yang sempurna dari segala setan dan binatang berbisa, serta dari segala pandangan mata yang jahat (ain).",
+        source = "HR. Bukhari",
+        referenceNumber = "No. 3371",
+        hadithGrade = "Sahih",
+        whenToRead = "Dibaca ketika mendoakan perlindungan untuk anak-anak (untuk satu anak laki-laki ganti 'u'iidzukumaa' menjadi 'u'iidzuka', untuk perempuan 'u'iidzuki')."
+    )
+    ,
+    DailyPrayerItem(
+        uniqueId = "doa_keluarga_pasangan_keturunan",
+        categoryId = "cat_keluarga",
+        title = "Doa Memohon Pasangan dan Keturunan Saleh",
+        arabic = "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِيْنَ إِمَامًا",
+        latin = "Rabbanaa hab lanaa min azwaajinaa wa dzurriyyaatinaa qurrata a'yun, waj'alnaa lilmuttaqiina imaamaa.",
+        translation = "Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyenang hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+        source = "QS. Al-Furqan: 74",
+        referenceNumber = "Surah ke-25, Ayat 74",
+        hadithGrade = "Al-Qur'an",
+        whenToRead = "Dibaca kapan saja, terutama setelah salat fardu dan di sepertiga malam."
+    ),
+    DailyPrayerItem(
+        uniqueId = "doa_keluarga_perlindungan_anak",
+        categoryId = "cat_keluarga",
+        title = "Doa Perlindungan untuk Anak dari Gangguan",
+        arabic = "أُعِيْذُكُمَا بِكَلِمَاتِ اللّٰهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+        latin = "U'iidzukumaa bikalimaatillaahit taammati min kulli syaithaanin wa haammah, wa min kulli 'ainin laammah.",
+        translation = "Aku memohonkan perlindungan untuk kalian berdua dengan kalimat-kalimat Allah yang sempurna dari segala setan dan binatang berbisa, serta dari segala pandangan mata yang jahat (ain).",
+        source = "HR. Bukhari",
+        referenceNumber = "No. 3371",
+        hadithGrade = "Sahih",
+        whenToRead = "Dibaca ketika mendoakan perlindungan untuk anak-anak (untuk satu anak laki-laki ganti 'u'iidzukumaa' menjadi 'u'iidzuka', untuk perempuan 'u'iidzuki')."
+    )
+    ,
+    DailyPrayerItem(
+        uniqueId = "doa_hati_keteguhan_iman",
+        categoryId = "cat_ilmu",
+        title = "Doa Memohon Keteguhan Hati di Atas Agama",
+        arabic = "يَا مُقَلِّبَ الْقُلُوْبِ ثَبِّتْ قَلْبِيْ عَلَى دِيْنِكَ",
+        latin = "Yaa muqallibal quluubi tsabbit qalbii 'alaa diinik.",
+        translation = "Wahai Zat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu.",
+        source = "HR. Tirmidzi",
+        referenceNumber = "No. 2140",
+        hadithGrade = "Sahih",
+        whenToRead = "Dibaca kapan saja untuk memohon keistiqamahan iman dan ketaatan."
+    ),
+    DailyPrayerItem(
+        uniqueId = "doa_ilmu_kelapangan_dada",
+        categoryId = "cat_ilmu",
+        title = "Doa Kelapangan Dada dan Kemudahan Urusan",
+        arabic = "رَبِّ اشْرَحْ لِيْ صَدْرِيْ، وَيَسِّرْ لِيْ أَمْرِيْ، وَاحْلُلْ عُقْدَةً مِنْ لِسَانِيْ، يَفْقَهُوْا قَوْلِيْ",
+        latin = "Rabbisyrah lii shadrii, wa yassir lii amrii, wahlul 'uqdatan min lisaanii, yafqahuu qaulii.",
+        translation = "Ya Tuhanku, lapangkanlah dadaku, mudahkanlah untukku urusanku, dan lepaskanlah kekakuan dari lidahku, agar mereka mengerti perkataanku.",
+        source = "QS. Thaha: 25-28",
+        referenceNumber = "Surah ke-20, Ayat 25-28",
+        hadithGrade = "Al-Qur'an",
+        whenToRead = "Dibaca sebelum belajar, berbicara di depan umum, atau menghadapi urusan penting."
+    )
+    ,
+    DailyPrayerItem(
+        uniqueId = "doa_alam_mendengar_petir",
+        categoryId = "cat_alam",
+        title = "Doa Ketika Mendengar Suara Petir",
+        arabic = "سُبْحَانَ الَّذِيْ يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيْفَتِهِ",
+        latin = "Subhaanal ladzii yusabbihur ra'du bihamdihi wal malaa-ikatu min khiifatih.",
+        translation = "Mahasuci Allah yang petir bertasbih dengan memuji-Nya, dan begitu pula para malaikat karena takut kepada-Nya.",
+        source = "HR. Malik dalam Al-Muwaththa' & Bukhari dalam Al-Adab Al-Mufrad",
+        referenceNumber = "Al-Adab Al-Mufrad No. 723",
+        hadithGrade = "Sahih Mauquf",
+        whenToRead = "Dibaca ketika mendengar suara petir atau guntur menggelegar."
+    ),
+    DailyPrayerItem(
+        uniqueId = "doa_alam_hujan_lebat",
+        categoryId = "cat_alam",
+        title = "Doa Memohon Hujan Dialihkan (Saat Hujan Lebat)",
+        arabic = "اَللّٰهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا، اَللّٰهُمَّ عَلَى الْآكَامِ وَالظِّرَابِ، وَبُطُوْنِ الْأَوْدِيَةِ، وَمَنَابِتِ الشَّجَرِ",
+        latin = "Allaahumma hawaalainaa wa laa 'alainaa. Allaahumma 'alal aakaami wazh zhiraabi, wa buthuunil audiyati, wa manaabitisy syajar.",
+        translation = "Ya Allah, turunkanlah hujan di sekitar kami dan jangan membahayakan kami. Ya Allah, turunkanlah hujan di dataran tinggi, bukit-bukit, perut lembah, dan tempat tumbuhnya pepohonan.",
+        source = "HR. Bukhari dan Muslim",
+        referenceNumber = "Bukhari No. 1014, Muslim No. 897",
+        hadithGrade = "Sahih (Muttafaq 'Alaih)",
+        whenToRead = "Dibaca ketika hujan turun sangat deras dan dikhawatirkan menimbulkan banjir atau kerusakan."
+    )
+    ,
+    DailyPrayerItem(
+        uniqueId = "doa_quran_rahmat_petunjuk",
+        categoryId = "cat_quran",
+        title = "Doa Memohon Rahmat dan Petunjuk Lurus",
+        arabic = "رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+        latin = "Rabbanaa aatinaa min ladunka rahmatan wa hayyi' lanaa min amrinaa rasyadaa.",
+        translation = "Ya Tuhan kami, berikanlah rahmat kepada kami dari sisi-Mu dan sempurnakanlah petunjuk yang lurus bagi kami dalam urusan kami.",
+        source = "QS. Al-Kahfi: 10",
+        referenceNumber = "Surah ke-18, Ayat 10",
+        hadithGrade = "Al-Qur'an",
+        whenToRead = "Dibaca saat menghadapi tantangan, ujian hidup, atau memohon petunjuk jalan keluar yang baik."
+    )
 )
