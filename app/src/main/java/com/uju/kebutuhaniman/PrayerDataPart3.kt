@@ -139,19 +139,3 @@ val prayersPart3 = listOf(
         whenToRead = "Dibaca kapan saja setelah salat maupun di waktu-waktu mustajab."
     )
 )
-    // ==========================================
-    // 11. AYAT DAN DOA PILIHAN AL-QUR'AN
-    // ==========================================
-    DailyPrayerItem(
-        uniqueId = "doa_quran_sapu_jagat",
-        categoryId = "cat_quran",
-        title = "Doa Kebaikan Dunia dan Akhirat (Rabbana Atina)",
-        arabic = "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
-        latin = "Rabbanaa aatinaa fid dunyaa hasanah, wa fil aakhirati hasanah, wa qinaa 'adzaaban naar.",
-        translation = "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, serta lindungilah kami dari azab neraka.",
-        source = "QS. Al-Baqarah: 201",
-        referenceNumber = "Surah ke-2, Ayat 201",
-        hadithGrade = "Al-Qur'an",
-        whenToRead = "Dibaca kapan saja setelah salat maupun di waktu-waktu mustajab."
-    )
-)
