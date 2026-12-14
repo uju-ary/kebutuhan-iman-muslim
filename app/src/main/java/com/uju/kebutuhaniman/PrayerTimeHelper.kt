@@ -81,7 +81,8 @@ object PrayerTimeHelper {
         val dateComponents = DateComponents.from(date)
 
         // Parameter Kemenag RI / Asia Tenggara (Subuh 20 derajat, Isya 18 derajat)
-        val params = CalculationMethod.SINGAPORE.parameters.copy().apply {
+        val params = CalculationMethod.SINGAPORE.parameters
+        params.apply {
             madhab = Madhab.SHAFI
             adjustments.fajr = 2
             adjustments.dhuhr = 2
