@@ -287,7 +287,7 @@ DailyPrayerItem(
     whenToRead = "Dapat dibaca kapan saja untuk memohon perlindungan dari syirik yang disadari maupun yang tidak disadari. Tidak terdapat penetapan khusus bahwa doa ini wajib dibaca pada pagi dan petang.",
     salatPosition = null,
     scholarlyNote = "Riwayat ini memiliki pembahasan jalur sanad. Al-Albani menilainya shahih dalam Shahih Al-Adab Al-Mufrad. Jangan menyamakan riwayat ini dengan hadis Shahih Bukhari.",
-    repeatCount = null,
+    repeatCount = 1,
     repeatNote = "Tidak menetapkan jumlah pengulangan khusus berdasarkan riwayat yang dicantumkan."
 )
 ,
@@ -339,7 +339,7 @@ DailyPrayerItem(
     whenToRead = "Dapat dibaca kapan saja ketika memohon kecukupan rezeki halal, pertolongan Allah, dan kemudahan dalam melunasi utang.",
     salatPosition = null,
     scholarlyNote = "Doa ini diajarkan Rasulullah SAW kepada Ali bin Abi Thalib untuk seseorang yang mengalami kesulitan memenuhi kewajibannya. Riwayat menyebutkan pertolongan Allah dalam melunasi utang.",
-    repeatCount = null,
+    repeatCount = 1,
     repeatNote = "Tidak ada jumlah pengulangan khusus yang ditetapkan dalam hadis."
 )
     ,
@@ -357,7 +357,7 @@ DailyPrayerItem(
         whenToRead = "Dapat dibaca kapan saja ketika dilanda kegelisahan, kesedihan, rasa malas beribadah/bekerja, atau tekanan utang.",
         salatPosition = null,
         scholarlyNote = "Dalam riwayat Anas bin Malik radhiyallahu 'anhu disebutkan bahwa Rasulullah ﷺ sering memperbanyak membaca doa ini.",
-        repeatCount = null,
+        repeatCount = 1,
         repeatNote = "Tidak terdapat penetapan jumlah pengulangan khusus dalam hadis."
     ),
     DailyPrayerItem(
@@ -392,7 +392,7 @@ DailyPrayerItem(
         whenToRead = "Dibaca ketika angin bertiup kencang atau badai datang.",
         salatPosition = null,
         scholarlyNote = "Dalam riwayat Aisyah radhiyallahu 'anha disebutkan bahwa Rasulullah ﷺ membaca doa ini setiap kali angin bertiup kencang.",
-        repeatCount = null,
+        repeatCount = 1,
         repeatNote = "Tidak terdapat penetapan jumlah pengulangan khusus dalam hadis."
     ),
     DailyPrayerItem(
@@ -426,7 +426,7 @@ DailyPrayerItem(
         whenToRead = "Saat menyadari kesalahan atau dosa, ketika bertaubat, dan kapan pun memohon ampunan Allah.",
         salatPosition = null,
         scholarlyNote = "Doa ini diucapkan Nabi Adam AS dan Hawa setelah melanggar larangan Allah. Menjadi teladan taubat: mengakui kesalahan dengan rendah hati lalu memohon ampun dan rahmat-Nya.",
-        repeatCount = null,
+        repeatCount = 1,
         repeatNote = "Dibaca sebanyak yang diperlukan, dengan penuh penyesalan dan harapan akan ampunan Allah."
     ),
     DailyPrayerItem(
@@ -443,7 +443,7 @@ DailyPrayerItem(
         whenToRead = "Setelah salat, saat mendoakan keluarga dan keturunan agar taat menegakkan salat, serta saat mendoakan orang tua dan kaum mukminin.",
         salatPosition = null,
         scholarlyNote = "Doa Nabi Ibrahim AS di dekat Baitullah. Mengandung permohonan agar diri dan keturunan konsisten menegakkan salat, serta ampunan bagi orang tua dan seluruh orang beriman.",
-        repeatCount = null,
+        repeatCount = 1,
         repeatNote = "Dapat dibaca kapan saja, terutama setelah salat dan di waktu-waktu mustajab."
     ),
     DailyPrayerItem(
@@ -460,7 +460,7 @@ DailyPrayerItem(
         whenToRead = "Saat ditimpa kesulitan, kesedihan, kegelisahan, atau ketika merasa terhimpit oleh masalah.",
         salatPosition = null,
         scholarlyNote = "Diucapkan Nabi Yunus AS dari dalam perut ikan di tengah tiga kegelapan. Dalam hadits riwayat At-Tirmidzi, Rasulullah SAW menyebutkan bahwa tidaklah seorang muslim berdoa dengan doa ini untuk suatu urusan kecuali Allah mengabulkannya.",
-        repeatCount = null,
+        repeatCount = 1,
         repeatNote = "Dibaca berulang-ulang dalam keadaan sulit, dengan penuh keyakinan kepada Allah."
     ),
     DailyPrayerItem(
@@ -477,7 +477,7 @@ DailyPrayerItem(
         whenToRead = "Saat memohon keturunan yang saleh, atau mendoakan anak dan calon anak agar menjadi baik.",
         salatPosition = null,
         scholarlyNote = "Doa Nabi Zakariya AS yang telah lanjut usia ketika melihat karunia Allah kepada Maryam. Allah mengabulkannya dengan menganugerahkan Nabi Yahya AS.",
-        repeatCount = null,
+        repeatCount = 1,
         repeatNote = "Dibaca kapan saja dengan sungguh-sungguh dan tidak berputus asa dari rahmat Allah."
     )
 )
